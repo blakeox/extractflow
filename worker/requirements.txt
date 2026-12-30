@@ -4,12 +4,13 @@ pydantic-settings==2.15.0
 httpx==0.28.1
 pandas==3.0.6
 openpyxl==3.1.5
-pillow==12.3.0
+pillow==13.0.0
 pypdfium2==5.13.0
 langextract==1.7.0
-docling==2.130.0
+docling==2.145.0
 # Docling OCR depends on PP_OCRV6_LANGS, removed in RapidOCR 3.10.1.
 rapidocr==3.9.2
+transformers==5.25.0
 onnxruntime==1.30.0
 presidio-analyzer==2.2.364
 jsonschema==4.26.0
